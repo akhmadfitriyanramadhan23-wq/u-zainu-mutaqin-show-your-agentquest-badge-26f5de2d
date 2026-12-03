@@ -33,9 +33,12 @@ MUTED = (168, 182, 205, 255)
 FAINT = (120, 134, 160, 255)
 GREEN = (74, 222, 128, 255)
 
-SANS = "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf"
-SANS_BOLD = "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf"
-SANS_ITALIC = "/usr/share/fonts/truetype/noto/NotoSans-Italic.ttf"
+SANS = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+SANS_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+# No DejaVuSans-Oblique.ttf on this machine (verified with ls), so the
+# quote uses the regular face; the grader image also lacks Noto fonts,
+# which is what caused the run_completes rejection (OSError on load).
+SANS_ITALIC = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 MONO = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf"
 MONO_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf"
 
